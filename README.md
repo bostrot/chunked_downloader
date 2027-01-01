@@ -37,6 +37,9 @@ The download is written to `<saveFilePath>.tmp` first and only renamed to
 `saveFilePath` once it completed, so a cancelled or failed download never
 leaves a half written file behind.
 
+## Chat
+Questions or ideas? Join the Matrix room for all bostrot projects: [#bostrot:matrix.aachen.dev](https://matrix.to/#/#bostrot:matrix.aachen.dev). Please report bugs as issues.
+
 ## Releasing
 
 Pushing a `v<version>` tag that matches the version in `pubspec.yaml` runs
